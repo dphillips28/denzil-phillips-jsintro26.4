@@ -122,3 +122,195 @@ nav a:hover {
     flex: 1 1 180px;
     text-align: center;
 }
+
+/* ========================================
+   Lesson 8: Message Form Styling
+   ======================================== */
+
+/* Form layout */
+
+#LeaveMessage form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Form labels */
+
+#LeaveMessage label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #14253d;
+}
+
+/* Input fields and message box */
+
+#LeaveMessage input,
+#LeaveMessage textarea {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: #243447;
+    background-color: #f5f7fa;
+    border: 1px solid #778899;
+    border-radius: 8px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+/* Message box sizing */
+
+#LeaveMessage textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+/* Accessible keyboard focus */
+
+#LeaveMessage input:focus,
+#LeaveMessage textarea:focus {
+    outline: 3px solid #087e83;
+    outline-offset: 2px;
+}
+
+/* Submit button */
+
+#LeaveMessage button {
+    background-color: #14253d;
+    color: white;
+    padding: 14px 24px;
+    min-height: 44px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#LeaveMessage button:hover {
+    background-color: #087e83;
+}
+
+/* Messages section */
+
+#messages ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#messages li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+    background-color: #e8eef5;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* Message author */
+
+#messages a {
+    color: #087e83;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Message text */
+
+#messages span {
+    flex: 1 1 200px;
+    min-width: 0;
+    line-height: 1.6;
+}
+
+/* Remove button */
+
+#messages button {
+    background-color: #14253d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    min-height: 44px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#messages button:hover {
+    background-color: #a12626;
+}
+
+/* Keyboard accessibility */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #087e83;
+    outline-offset: 3px;
+}
+
+nav a:focus-visible {
+    outline-color: #55d6d9;
+}
+
+/* Footer styling */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #243447;
+    font-size: 14px;
+}
+
+/* Mobile responsive styling */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    #LeaveMessage input,
+    #LeaveMessage textarea {
+        font-size: 16px;
+        padding: 14px;
+        min-height: 44px;
+    }
+
+    #LeaveMessage button,
+    #messages button {
+        width: 100%;
+        min-height: 48px;
+    }
+
+    #messages li {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #messages span {
+        flex: auto;
+    }
+}
