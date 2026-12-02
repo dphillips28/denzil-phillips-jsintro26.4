@@ -314,3 +314,39 @@ footer {
         flex: auto;
     }
 }
+
+/* ========================================
+   Lesson 9: Projects Section Styling
+   ======================================== */
+
+#Projects ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 0;
+    list-style: none;
+}
+
+#Projects li {
+    background-color: #e8eef5;
+    color: #243447;
+    padding: 18px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    flex: 1 1 250px;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile responsive styling */
+
+@media (max-width: 600px) {
+
+    #Projects ul {
+        flex-direction: column;
+    }
+
+    #Projects li {
+        flex: auto;
+        padding: 15px;
+    }
+}
