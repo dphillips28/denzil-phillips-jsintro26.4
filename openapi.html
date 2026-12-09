@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Explorer | Denzil Phillips</title>
+    <link rel="stylesheet" href="css/openapi.css">
+    <script src="js/openapi.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Book Explorer</h1>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Back to Portfolio</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Discover Books and Authors</h2>
+
+            <p>
+                Explore books and authors using data from
+                the Open Library API.
+            </p>
+
+            <div class="api-buttons">
+                <button id="booksButton" type="button">
+                    Explore Books
+                </button>
+
+                <button id="authorsButton" type="button">
+                    Explore Authors
+                </button>
+            </div>
+        </section>
+
+        <section>
+            <h2 id="resultsHeading">Explore the Collection</h2>
+
+            <p id="status" role="status"></p>
+
+            <div id="results"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by Denzil Phillips</p>
+    </footer>
+
+</body>
+
+</html>
