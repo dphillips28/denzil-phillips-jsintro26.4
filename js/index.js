@@ -120,3 +120,64 @@ messageForm.addEventListener("submit", function (event) {
     // Clear the form fields
     messageForm.reset();
 });
+
+/* ========================================
+   Lesson 9: Fetch GitHub Repositories
+   ======================================== */
+
+// Fetch repositories from the GitHub API
+fetch("https://api.github.com/users/dphillips28/repos")
+
+    // Convert the response to JSON
+    .then(function (response) {
+
+        if (!response.ok) {
+            throw new Error("Unable to retrieve GitHub repositories.");
+        }
+
+        return response.json();
+    })
+
+    // Handle the repository data
+    .then(function (data) {
+
+        const repositories = data;
+
+        // Display repositories in the console
+        console.log(repositories);
+
+        // Select the Projects section
+        const projectSection = document.getElementById("Projects");
+
+        // Select the unordered list
+        const projectList = projectSection.querySelector("ul");
+
+        // Loop through the repositories
+        for (let i = 0; i < repositories.length; i++) {
+
+            // Create a new list item
+            const project = document.createElement("li");
+
+            // Display the repository name
+            project.innerText = repositories[i].name;
+
+            // Append the project to the list
+            projectList.appendChild(project);
+        }
+    })
+
+    // Handle errors
+    .catch(function (error) {
+
+        console.error("Error fetching repositories:", error);
+
+        const projectSection = document.getElementById("Projects");
+        const projectList = projectSection.querySelector("ul");
+
+        const errorMessage = document.createElement("li");
+
+        errorMessage.innerText =
+            "Unable to load GitHub repositories. Please try again later.";
+
+        projectList.appendChild(errorMessage);
+    });
