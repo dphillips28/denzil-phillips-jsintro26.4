@@ -1,0 +1,192 @@
+/* ========================================
+   Lesson 10: Book Explorer
+   Forest Green Theme
+   ======================================== */
+
+body {
+    background-color: #f5f7fa;
+    color: #243447;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    margin: 0;
+}
+
+/* Main page title */
+
+h1 {
+    color: #166534;
+    font-size: 42px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+/* Section headings */
+
+h2 {
+    color: #14532d;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* Navigation bar */
+
+nav {
+    background-color: #14532d;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Position navigation above the title */
+
+header {
+    display: flex;
+    flex-direction: column;
+}
+
+header nav {
+    order: -1;
+}
+
+/* General section styling */
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* API navigation buttons */
+
+.api-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.api-buttons button {
+    background-color: #14532d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.api-buttons button:hover {
+    background-color: #166534;
+}
+
+/* Keyboard accessibility */
+
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #b45309;
+    outline-offset: 4px;
+}
+
+nav a:focus-visible {
+    outline-color: white;
+}
+
+/* API results layout */
+
+#results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+/* Book and author cards */
+
+.result-card {
+    background-color: #e7f0e9;
+    padding: 20px;
+    border-radius: 10px;
+    overflow-wrap: anywhere;
+}
+
+.result-card h3 {
+    color: #14532d;
+    margin-top: 0;
+}
+
+.result-card p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Loading and error messages */
+
+#status {
+    text-align: center;
+    font-weight: bold;
+    color: #14532d;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: #14532d;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .api-buttons {
+        flex-direction: column;
+    }
+
+    .api-buttons button {
+        width: 100%;
+    }
+
+    #results {
+        grid-template-columns: 1fr;
+    }
+}
