@@ -98,7 +98,7 @@ messageForm.addEventListener("submit", function (event) {
     const removeButton = document.createElement("button");
 
     // Set the button text and type
-    removeButton.innerText = "remove";
+    removeButton.innerText = "Remove";
     removeButton.type = "button";
 
     // Handle the remove button click
