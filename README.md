@@ -15,6 +15,7 @@ The Book Explorer uses the Open Library API to display South African literature 
 - HTML
 - CSS
 - JavaScript
+- GitHub API
 - Open Library API
 - Git and GitHub
 
